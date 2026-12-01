@@ -1,10 +1,10 @@
 {
   "redirects": [
-    { "source": "/old-page.html", "destination": "/new-page.html", "permanent": true }
-  ]
-}
-{
-  "redirects": [
+    {
+      "source": "/old-page.html",
+      "destination": "/new-page.html",
+      "permanent": true
+    },
     {
       "source": "/index.html",
       "destination": "/",
@@ -17,4 +17,3 @@
     }
   ]
 }
-
